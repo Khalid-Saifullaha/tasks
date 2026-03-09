@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Heading styling */
+h2 {
+  color: blue;
+  text-align: center;
+  font-size: 24px;
+  font-family: "Noto Sans", sans-serif;
+  font-style: normal;
+}
+
+/* Paragraphs */
+.para1 {
+  color: green;
+  text-align: left;
+  font-size: 18px;
+  font-family: "Noto Sans", sans-serif;
+  font-style: italic;
+}
+
+.para2 {
+  color: purple;
+  text-align: justify;
+  font-size: 16px;
+  font-family: "Noto Sans", sans-serif;
+  font-style: normal;
+}
+
+/* List */
+.myList {
+  color: brown;
+  font-size: 16px;
+  font-family: "Noto Sans", sans-serif;
+  font-style: normal;
+}

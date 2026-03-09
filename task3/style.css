@@ -1,0 +1,32 @@
+/* Universal selector */
+* {
+  margin: 5px;
+  padding: 5px;
+}
+
+/* Tag selector */
+p {
+  color: #333;
+  font-size: 16px;
+}
+
+/* Class selector */
+.important {
+  color: green;
+  font-weight: bold;
+  background: #e0f7e0;
+  padding: 8px;
+}
+
+/* ID selector */
+#specialHeading {
+  color: blue;
+  text-decoration: underline;
+}
+
+/* Div inside container */
+.container div {
+  background: lightgray;
+  padding: 10px;
+  border: 1px solid #999;
+}
